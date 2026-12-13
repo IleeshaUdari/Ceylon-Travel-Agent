@@ -1,0 +1,458 @@
+{
+  "next_destination_id": 14,
+  "destinations": [
+    {
+      "id": 0,
+      "name": "Temple of Tooth",
+      "city": "Kandy",
+      "province": "Central",
+      "category": "Temple",
+      "description": "Sacred Buddhist temple housing the relic of the tooth of the Buddha beside Kandy Lake.",
+      "entry_fee": 2000.0,
+      "rating": 5,
+      "is_unesco": true,
+      "tags": [
+        "sacred",
+        "culture",
+        "unesco",
+        "history"
+      ],
+      "latitude": 7.2936,
+      "longitude": 80.6413,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 1,
+      "name": "Peradeniya Botanical Garden",
+      "city": "Kandy",
+      "province": "Central",
+      "category": "Nature",
+      "description": "Renowned 147-acre royal botanical gardens famous for orchids, giant bamboo, and palm avenues.",
+      "entry_fee": 1000.0,
+      "rating": 5,
+      "is_unesco": false,
+      "tags": [
+        "garden",
+        "nature",
+        "orchids",
+        "relaxing"
+      ],
+      "latitude": 7.2683,
+      "longitude": 80.5965,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 2,
+      "name": "Galle Face Green",
+      "city": "Colombo",
+      "province": "Western",
+      "category": "Beach",
+      "description": "Iconic oceanfront urban promenade ideal for sunset walks, street food, and sea breeze.",
+      "entry_fee": 0.0,
+      "rating": 4,
+      "is_unesco": false,
+      "tags": [
+        "sunset",
+        "street-food",
+        "ocean",
+        "free"
+      ],
+      "latitude": 6.9275,
+      "longitude": 79.8448,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 3,
+      "name": "Colombo National Museum",
+      "city": "Colombo",
+      "province": "Western",
+      "category": "Heritage",
+      "description": "Sri Lanka's largest museum showcasing royal regalia, ancient artifacts, and Kandyan heritage.",
+      "entry_fee": 500.0,
+      "rating": 4,
+      "is_unesco": false,
+      "tags": [
+        "museum",
+        "history",
+        "colonial",
+        "culture"
+      ],
+      "latitude": 6.9101,
+      "longitude": 79.8609,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 4,
+      "name": "Galle Fort",
+      "city": "Galle",
+      "province": "Southern",
+      "category": "Heritage",
+      "description": "16th-century Portuguese and Dutch fortified coastal town with lighthouse, ramparts, and cafes.",
+      "entry_fee": 0.0,
+      "rating": 5,
+      "is_unesco": true,
+      "tags": [
+        "unesco",
+        "fort",
+        "coastal",
+        "architecture",
+        "free"
+      ],
+      "latitude": 6.0269,
+      "longitude": 80.217,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 5,
+      "name": "Jungle Beach",
+      "city": "Galle",
+      "province": "Southern",
+      "category": "Beach",
+      "description": "Sheltered turquoise bay tucked behind Rumassala hill, great for swimming and snorkeling.",
+      "entry_fee": 0.0,
+      "rating": 5,
+      "is_unesco": false,
+      "tags": [
+        "beach",
+        "snorkeling",
+        "calm-water",
+        "free"
+      ],
+      "latitude": 6.0176,
+      "longitude": 80.2412,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 6,
+      "name": "Gregory Lake",
+      "city": "Nuwara Eliya",
+      "province": "Central",
+      "category": "Hill Country",
+      "description": "Scenic highland lake surrounded by misty tea hills, boating docks, and lakeside trails.",
+      "entry_fee": 500.0,
+      "rating": 4,
+      "is_unesco": false,
+      "tags": [
+        "lake",
+        "misty",
+        "boating",
+        "cool-climate"
+      ],
+      "latitude": 6.957,
+      "longitude": 80.7795,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 7,
+      "name": "Hakgala Botanical Garden",
+      "city": "Nuwara Eliya",
+      "province": "Central",
+      "category": "Nature",
+      "description": "High-altitude botanical garden famed for roses, ferns, cloud-forest flora, and mountain views.",
+      "entry_fee": 1000.0,
+      "rating": 4,
+      "is_unesco": false,
+      "tags": [
+        "botanical",
+        "highlands",
+        "roses",
+        "flora"
+      ],
+      "latitude": 6.9242,
+      "longitude": 80.8224,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 8,
+      "name": "Nine Arch Bridge",
+      "city": "Ella",
+      "province": "Uva",
+      "category": "Hill Country",
+      "description": "Iconic colonial-era stone viaduct surrounded by emerald tea estates and jungle hills.",
+      "entry_fee": 0.0,
+      "rating": 5,
+      "is_unesco": false,
+      "tags": [
+        "railway",
+        "photography",
+        "tea-country",
+        "free"
+      ],
+      "latitude": 6.8768,
+      "longitude": 81.0608,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 9,
+      "name": "Little Adam's Peak",
+      "city": "Ella",
+      "province": "Uva",
+      "category": "Adventure",
+      "description": "Accessible ridge hike offering sweeping panoramic views across Ella Gap and tea plantations.",
+      "entry_fee": 0.0,
+      "rating": 5,
+      "is_unesco": false,
+      "tags": [
+        "hiking",
+        "sunrise",
+        "mountains",
+        "free"
+      ],
+      "latitude": 6.8576,
+      "longitude": 81.0652,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 10,
+      "name": "Sigiriya Rock Fortress",
+      "city": "Sigiriya",
+      "province": "North-Central",
+      "category": "Heritage",
+      "description": "5th-century sky citadel and royal palace perched atop a dramatic 200m volcanic rock.",
+      "entry_fee": 6000.0,
+      "rating": 5,
+      "is_unesco": true,
+      "tags": [
+        "unesco",
+        "fortress",
+        "frescoes",
+        "iconic"
+      ],
+      "latitude": 7.957,
+      "longitude": 80.7603,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 11,
+      "name": "Pidurangala Rock",
+      "city": "Sigiriya",
+      "province": "North-Central",
+      "category": "Adventure",
+      "description": "Ancient monastery rock climb offering the best sunrise viewpoint facing Sigiriya Lion Rock.",
+      "entry_fee": 1000.0,
+      "rating": 5,
+      "is_unesco": false,
+      "tags": [
+        "hiking",
+        "sunrise",
+        "viewpoint",
+        "budget"
+      ],
+      "latitude": 7.9669,
+      "longitude": 80.7619,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 12,
+      "name": "Jaffna Fort",
+      "city": "Jaffna",
+      "province": "Northern",
+      "category": "Heritage",
+      "description": "Star-shaped coastal fortress built by the Portuguese and expanded by the Dutch overlooking the lagoon.",
+      "entry_fee": 500.0,
+      "rating": 4,
+      "is_unesco": false,
+      "tags": [
+        "fort",
+        "lagoon",
+        "northern-heritage",
+        "sunset"
+      ],
+      "latitude": 9.6621,
+      "longitude": 80.0085,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    },
+    {
+      "id": 13,
+      "name": "Nallur Kandaswamy Temple",
+      "city": "Jaffna",
+      "province": "Northern",
+      "category": "Temple",
+      "description": "Historic Dravidian-style Hindu kovil famous for its golden gopuram and vibrant traditions.",
+      "entry_fee": 0.0,
+      "rating": 5,
+      "is_unesco": false,
+      "tags": [
+        "temple",
+        "culture",
+        "architecture",
+        "free"
+      ],
+      "latitude": 9.6746,
+      "longitude": 80.0294,
+      "created_at": "2026-12-03T10:18:51",
+      "updated_at": "2026-12-03T10:18:51"
+    }
+  ],
+  "travelers": {
+    "1": {
+      "user_id": "1",
+      "name": "Amal",
+      "home_city": "Colombo",
+      "weekend_budget_LKR": 5000.0,
+      "preferred_category": "Beach",
+      "bio": "Weekend explorer from Colombo looking for scenic rail trips and coastal escapes."
+    },
+    "2": {
+      "user_id": "2",
+      "name": "Nimal",
+      "home_city": "Kandy",
+      "weekend_budget_LKR": 7500.0,
+      "preferred_category": "Hill Country",
+      "bio": "Hill-country traveler based in Kandy who enjoys botanical walks and heritage."
+    },
+    "3": {
+      "user_id": "3",
+      "name": "Kasun",
+      "home_city": "Galle",
+      "weekend_budget_LKR": 6000.0,
+      "preferred_category": "Heritage",
+      "bio": "Southern coast creative passionate about UNESCO sites and fort towns."
+    },
+    "4": {
+      "user_id": "4",
+      "name": "Tharindu",
+      "home_city": "Negombo",
+      "weekend_budget_LKR": 10000.0,
+      "preferred_category": "Adventure",
+      "bio": "Adventure seeker with a flexible weekend budget for highlands and ancient citadels."
+    },
+    "5": {
+      "user_id": "5",
+      "name": "Sahan",
+      "home_city": "Jaffna",
+      "weekend_budget_LKR": 4500.0,
+      "preferred_category": "Temple",
+      "bio": "Budget-conscious traveler from Jaffna seeking practical cultural getaways."
+    }
+  },
+  "weather": {
+    "Kandy": {
+      "city": "Kandy",
+      "summary": "Warm and cloudy, 25C, light rain likely",
+      "temp_c": 25,
+      "rain_likely": true,
+      "condition": "Cloudy / Light Rain"
+    },
+    "Colombo": {
+      "city": "Colombo",
+      "summary": "Hot and humid, 30C, partly cloudy",
+      "temp_c": 30,
+      "rain_likely": false,
+      "condition": "Partly Cloudy"
+    },
+    "Galle": {
+      "city": "Galle",
+      "summary": "Warm and sunny, 29C, sea breeze",
+      "temp_c": 29,
+      "rain_likely": false,
+      "condition": "Sunny / Sea Breeze"
+    },
+    "Jaffna": {
+      "city": "Jaffna",
+      "summary": "Hot and dry, 32C, clear skies",
+      "temp_c": 32,
+      "rain_likely": false,
+      "condition": "Clear & Sunny"
+    },
+    "Nuwara Eliya": {
+      "city": "Nuwara Eliya",
+      "summary": "Cool and misty, 18C, rain likely",
+      "temp_c": 18,
+      "rain_likely": true,
+      "condition": "Misty / Rain Likely"
+    },
+    "Ella": {
+      "city": "Ella",
+      "summary": "Pleasant and breezy, 22C, afternoon mist",
+      "temp_c": 22,
+      "rain_likely": false,
+      "condition": "Breezy Highlands"
+    },
+    "Sigiriya": {
+      "city": "Sigiriya",
+      "summary": "Warm and sunny, 31C, dry breeze",
+      "temp_c": 31,
+      "rain_likely": false,
+      "condition": "Warm & Sunny"
+    }
+  },
+  "trains": [
+    {
+      "origin": "Colombo",
+      "destination": "Kandy",
+      "train": "Udarata Manike",
+      "duration": "approx 2h 45m",
+      "fare_LKR": 300.0
+    },
+    {
+      "origin": "Colombo",
+      "destination": "Galle",
+      "train": "Ruhunu Kumari",
+      "duration": "approx 2h 15m",
+      "fare_LKR": 250.0
+    },
+    {
+      "origin": "Colombo",
+      "destination": "Jaffna",
+      "train": "Yal Devi",
+      "duration": "approx 6h 30m",
+      "fare_LKR": 500.0
+    },
+    {
+      "origin": "Colombo",
+      "destination": "Badulla",
+      "train": "Podi Menike",
+      "duration": "approx 8h 30m",
+      "fare_LKR": 450.0
+    },
+    {
+      "origin": "Colombo",
+      "destination": "Matara",
+      "train": "Galu Kumari",
+      "duration": "approx 2h 30m",
+      "fare_LKR": 300.0
+    },
+    {
+      "origin": "Kandy",
+      "destination": "Ella",
+      "train": "Ella Odyssey",
+      "duration": "approx 6h 00m",
+      "fare_LKR": 400.0
+    },
+    {
+      "origin": "Galle",
+      "destination": "Colombo",
+      "train": "Ruhunu Kumari",
+      "duration": "approx 2h 15m",
+      "fare_LKR": 250.0
+    },
+    {
+      "origin": "Kandy",
+      "destination": "Colombo",
+      "train": "Udarata Manike",
+      "duration": "approx 2h 45m",
+      "fare_LKR": 300.0
+    },
+    {
+      "origin": "Jaffna",
+      "destination": "Colombo",
+      "train": "Yal Devi",
+      "duration": "approx 6h 30m",
+      "fare_LKR": 500.0
+    }
+  ]
+}
